@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 164">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f8dfc7"/>
+      <stop offset="1" stop-color="#fffdf5"/>
+    </linearGradient>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#e6edec" stop-opacity=".65"/>
+    </linearGradient>
+    <pattern id="floors" width="8" height="6" patternUnits="userSpaceOnUse">
+      <rect width="8" height="6" fill="#466263"/>
+      <path d="M0 0H8M0 0V6" stroke="#fdf1da" stroke-width="1.5"/>
+    </pattern>
+    <g id="tree">
+      <path d="M0 0v-17" stroke="#3b514d" stroke-width="2"/>
+      <ellipse cy="-19" rx="8" ry="13" fill="#708e73"/>
+    </g>
+    <g id="side">
+      <path fill="#cec9bb" d="M0 63 48 45 63 49 103 34 162 62 250 83V164H0Z"/>
+      <path fill="#acb6ad" d="M0 60 53 73 96 62 157 81 205 72 250 84V164H0Z"/>
+      <path fill="#fffdf7" d="M0 71Q34 61 66 72T135 71Q166 63 210 83T250 80V164H0Z"/>
+      <path fill="#c5cec9" d="M0 107H34V94H52V111H75V100H100V114H218V106H250V164H0Z"/>
+      <path fill="#869591" d="M0 121H60V164H0ZM64 114H92V164H64ZM98 130H124V164H98Z"/>
+      <path fill="url(#mist)" d="M0 88Q46 78 85 89T159 82V164H0Z"/>
+      <path fill="#c2cea7" d="M65 164Q138 149 250 155V164Z"/>
+      <use href="#tree" x="226" y="157"/>
+      <use href="#tree" transform="translate(207 157) scale(.7)"/>
+      <rect x="144" y="35" width="34" height="122" fill="url(#floors)"/>
+      <path d="M140 34H182" stroke="#304545" stroke-width="5"/>
+      <path d="M144 30H178" stroke="#799566" stroke-width="4"/>
+      <path d="M161 29V156" stroke="#fff9ef" stroke-width="10"/>
+      <g fill="none" stroke="#fb5c27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M104 15H147Q161 15 161 29V135Q161 147 176 147H197M191 141L197 147 191 153"/>
+        <path d="M156 68 161 74 166 68M156 106 161 112 166 106"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="500" height="164" fill="url(#sky)"/>
+  <circle cx="250" cy="48" r="31" fill="#ff9851"/>
+  <use href="#side"/>
+  <use href="#side" transform="translate(500) scale(-1 1)"/>
+</svg>
